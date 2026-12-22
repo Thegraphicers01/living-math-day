@@ -18,7 +18,7 @@ import { QRCodeSVG } from "qrcode.react";
 import QrModal, { type QrItem } from "./QrModal";
 
 /** Swap this for your GitHub Gist / repo URL: it feeds QR #2 (“Copy the Master Prompt”). */
-const PROMPT_URL = "https://github.com/Thegraphicers01/Living-Math";
+const PROMPT_URL = "https://github.com/Thegraphicers01/living-math-day";
 
 /** Quiet credit shown on the last slide only. */
 const WATERMARK = "F.Y. B.Sc.(CS) · Abdul Rehman Qureshi";
